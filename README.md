@@ -1,5 +1,13 @@
 # Artifact Relay
 
+> [!WARNING]
+> **Archived on December 13, 2026.** This project is no longer maintained.
+> No further updates, security fixes, or support are planned.
+> The source code and existing releases remain available. Forks are welcome.
+>
+> The documentation below is preserved for reference. Descriptions of the managed beta,
+> pricing, and support reflect the project at the time of release. They do not indicate current availability.
+
 Artifact Relay is a small, self-hosted, single-user service for publishing Markdown or
 standalone HTML as mobile-friendly web pages. A bearer-authenticated API publishes immutable
 artifacts; viewers log in with one password. Optional, revocable share links can grant access
